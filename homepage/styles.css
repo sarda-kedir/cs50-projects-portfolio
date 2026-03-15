@@ -1,0 +1,36 @@
+/* Tag selectors */
+h1, h2, p {
+    font-family: Arial, sans-serif;
+}
+
+/* Class selectors */
+.navbar {
+    margin-bottom: 20px;
+}
+.card {
+    border-radius: 15px;
+}
+
+/* ID selectors */
+#formResult {
+    font-weight: bold;
+    color: green;
+}
+
+/* Attribute selector */
+input[type="text"], input[type="email"], textarea {
+    border: 2px solid #ccc;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Pseudo-class selector */
+button:hover {
+    opacity: 0.8;
+}
+
+/* Additional properties */
+body {
+    background-color: #f9f9f9;
+    margin: 0;
+}
